@@ -1,0 +1,5 @@
+Array ordenado:
+1 2 3 5 7 9 
+
+Collection ordenada:
+1 2 3 5 7 9 
